@@ -1,0 +1,12 @@
+{
+  "name": "let-ai-fix-it",
+  "owner": { "name": "Let AI Fix It" },
+  "metadata": { "description": "Fix everyday Windows problems with Claude." },
+  "plugins": [
+    {
+      "name": "let-ai-fix-it",
+      "source": "./",
+      "description": "Full C: drive, slow startup, bad Wi-Fi. Scans first, asks before changing anything."
+    }
+  ]
+}
