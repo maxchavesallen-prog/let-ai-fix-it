@@ -1,6 +1,6 @@
 ---
 name: pc-checkup
-description: Use when the user wants a general check of a Windows PC, says it is slow without saying why, or does not know where to start. Runs the read-only space, startup and network scans and points to the one fix that matters most.
+description: "Use when the user wants a general check of a Windows PC, says it is slow without saying why, or does not know where to start. Runs the read-only space, startup and network scans and points to the one fix that matters most."
 ---
 
 # PC checkup

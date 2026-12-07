@@ -1,7 +1,7 @@
 {
   "name": "let-ai-fix-it",
-  "version": "0.1.0",
-  "description": "Fix everyday Windows problems with Claude: full C: drive, slow startup, bad Wi-Fi. Scans first, asks before changing anything.",
+  "version": "0.2.0",
+  "description": "Fix everyday Windows problems with Claude: full C: drive, slow startup, bad Wi-Fi, unknown accounts. Scans first, asks before changing anything.",
   "author": { "name": "Let AI Fix It" },
   "license": "MIT",
   "keywords": ["windows", "cleanup", "disk-space", "startup", "wifi"]

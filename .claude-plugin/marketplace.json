@@ -6,7 +6,7 @@
     {
       "name": "let-ai-fix-it",
       "source": "./",
-      "description": "Full C: drive, slow startup, bad Wi-Fi. Scans first, asks before changing anything."
+      "description": "Full C: drive, slow startup, bad Wi-Fi, unknown accounts. Scans first, asks before changing anything."
     }
   ]
 }

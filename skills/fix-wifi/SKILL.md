@@ -1,6 +1,6 @@
 ---
 name: fix-wifi
-description: Use when Wi-Fi or internet on a Windows PC is slow, laggy or dropping. Tests the router and the internet separately to find which one is the problem, then suggests the smallest fix.
+description: "Use when Wi-Fi or internet on a Windows PC is slow, laggy or dropping. Tests the router and the internet separately to find which one is the problem, then suggests the smallest fix."
 ---
 
 # Fix Wi-Fi

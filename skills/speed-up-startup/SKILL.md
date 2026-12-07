@@ -1,6 +1,6 @@
 ---
 name: speed-up-startup
-description: Use when a Windows PC is slow to start or slow after login, or the user asks which apps open with Windows or what is using memory. Lists startup apps and turns off only the ones the user picks.
+description: "Use when a Windows PC is slow to start or slow after login, or the user asks which apps open with Windows or what is using memory. Lists startup apps and turns off only the ones the user picks."
 ---
 
 # Speed up startup

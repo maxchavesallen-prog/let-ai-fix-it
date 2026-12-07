@@ -1,6 +1,6 @@
 ---
 name: free-up-space
-description: Use when a Windows PC's C: drive (or another drive) is full or low on space, or the user asks what is using disk space or wants a game moved to another drive. Scans first, shows a list, and changes only what the user approves.
+description: "Use when a Windows PC's C: drive (or another drive) is full or low on space, or the user asks what is using disk space or wants a game moved to another drive. Scans first, shows a list, and changes only what the user approves."
 ---
 
 # Free up space
